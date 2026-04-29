@@ -1,0 +1,1 @@
+Project ini berupa pembuatan web portofolio menggunakan HTML,CSS (Bootstrap), dan JavaScript. Webnya terdiri dari Home,About,Projects,Skills,dan Contact.

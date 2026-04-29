@@ -1,0 +1,131 @@
+/* style.css (Tema Langit Malam / Night Sky) */
+body {
+    /* Warna background utama: Hitam pekat kebiruan (seperti langit malam) */
+    background-color: #050810; 
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+/* Mengubah warna background semua Card (Halaman About, Project) */
+.card {
+    background-color: #121e33 !important; /* Biru gelap elegan */
+    border: 1px solid rgba(0, 195, 255, 0.2); /* Menghilangkan garis pinggir bawaan agar lebih mulus */
+    box-shadow: 0 0 10px rgba(0, 195, 255, 0.1); /* Efek bayangan agar seolah mengambang */
+    transition: all 0.3s ease-in-out;
+}
+
+.card:hover {
+    border: 1px solid rgba(0, 195, 255, 0.8);
+    /* Dua lapis bayangan untuk efek neon yang realistis */
+    box-shadow: 0 0 15px rgba(0, 195, 255, 0.5), 0 0 30px rgba(0, 195, 255, 0.3);
+    transform: translateY(-5px); /* Efek mengambang / terangkat */
+}
+
+/* Penyesuaian Hero Section di halaman Home */
+.hero-section {
+    background-color: #121e33; 
+    padding: 80px 0;
+    border-radius: 12px; 
+    border: 1px solid rgba(0, 195, 255, 0.2);
+    box-shadow: 0 0 15px rgba(0, 195, 255, 0.2); 
+}
+
+/* Efek interaksi untuk gambar di gallery */
+.gallery-img {
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    border-radius: 8px;
+    height: 400px;
+    width: 100%;
+    object-fit: contain;
+}
+
+.gallery-img:hover {
+    border: 1px solid rgba(0, 195, 255, 0.8);
+    transform: scale(1.05); 
+    box-shadow: 0 0 20px rgba(0, 195, 255, 0.6), 0 0 40px rgba(0, 195, 255, 0.2); /* Bayangan membesar saat di-hover */
+}
+
+/* Efek glow saat mengetik di dalam form */
+.form-control:focus {
+    background-color: #1a2942;
+    color: white;
+    border-color: rgba(0, 195, 255, 0.8);
+    box-shadow: 0 0 10px rgba(0, 195, 255, 0.5);
+}
+
+/* Efek Glow untuk Tombol Primary (Biru) */
+.btn-primary {
+    background-color: transparent;
+    border: 1px solid rgba(0, 195, 255, 0.8);
+    color: #00c3ff;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 0 8px rgba(0, 195, 255, 0.2);
+}
+
+.btn-primary:hover {
+    background-color: rgba(0, 195, 255, 0.1);
+    color: #ffffff;
+    border: 1px solid rgba(0, 195, 255, 1);
+    box-shadow: 0 0 15px rgba(0, 195, 255, 0.6), 0 0 30px rgba(0, 195, 255, 0.3);
+    transform: translateY(-2px);
+}
+
+/* Efek Glow untuk Tombol Success (Hijau di Home Page) */
+.btn-success {
+    background-color: transparent;
+    border: 1px solid rgba(0, 255, 136, 0.8);
+    color: #00ff88;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 0 8px rgba(0, 255, 136, 0.2);
+}
+
+.btn-success:hover {
+    background-color: rgba(0, 255, 136, 0.1);
+    color: #ffffff;
+    border: 1px solid rgba(0, 255, 136, 1);
+    box-shadow: 0 0 15px rgba(0, 255, 136, 0.6), 0 0 30px rgba(0, 255, 136, 0.3);
+    transform: translateY(-2px);
+}
+
+/* Efek Glow untuk teks link di Navbar */
+.navbar-dark .navbar-nav .nav-link {
+    transition: all 0.3s ease-in-out;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover, 
+.navbar-dark .navbar-nav .nav-link.active {
+    color: #00c3ff !important;
+    text-shadow: 0 0 10px rgba(0, 195, 255, 0.8), 0 0 20px rgba(0, 195, 255, 0.4);
+}
+
+/* Membuat Progress Bar bercahaya dari dalam */
+.progress-bar {
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+/* Menyempurnakan form input di Contact agar gelap saat diam dan menyala saat diklik */
+.form-control {
+    background-color: rgba(18, 30, 51, 0.6);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease-in-out;
+}
+
+.form-control:focus {
+    background-color: #121e33;
+    color: #ffffff;
+    border-color: rgba(0, 195, 255, 0.8);
+    box-shadow: 0 0 15px rgba(0, 195, 255, 0.6);
+}
+
+/* Menyesuaikan placeholder form agar terbaca di background gelap */
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
